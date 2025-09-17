@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&display=swap');
+
+@layer base {
+  body {
+    @apply bg-dark-100 text-white font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-gold text-dark-100 px-[30px] py-[15px] rounded-full font-semibold text-[16px] transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-gold-500/25;
+  }
+  
+  .btn-secondary {
+    @apply border-2 border-gold-500 text-gold-500 px-[30px] py-[15px] rounded-full font-semibold text-[16px] transition-all duration-300 hover:bg-gold-500 hover:text-dark-100 hover:scale-105;
+  }
+  
+  .section-padding {
+    @apply px-[20px] md:px-[40px] lg:px-[80px] xl:px-[120px];
+  }
+  
+  .container-max {
+    @apply max-w-[1400px] mx-auto;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-gold-400 to-gold-600 bg-clip-text text-transparent;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-gold-500/10;
+  }
+  
+  .mystical-border {
+    @apply border border-gold-500/30 rounded-[20px] backdrop-blur-sm bg-dark-200/50;
+  }
+  
+  .parallax-bg {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+}
+
+@layer utilities {
+  .animate-float-delay {
+    animation: float 6s ease-in-out infinite 2s;
+  }
+  
+  .animate-float-delay-2 {
+    animation: float 6s ease-in-out infinite 4s;
+  }
+  
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  
+  .glow-gold {
+    box-shadow: 0 0 20px rgba(251, 191, 36, 0.3);
+  }
+  
+  .glow-purple {
+    box-shadow: 0 0 20px rgba(147, 51, 234, 0.3);
+  }
+}

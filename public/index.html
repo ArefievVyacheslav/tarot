@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таро Лина - Профессиональный таролог 🔮</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark': {
+                            100: '#1a1a2e',
+                            200: '#16213e',
+                            300: '#0f3460'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+        .text-gradient {
+            background: linear-gradient(45deg, #fbbf24, #f59e0b, #d97706);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .btn-primary {
+            background: linear-gradient(45deg, #ec4899, #be185d);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(236, 72, 153, 0.3);
+        }
+        .mystical-border {
+            background: linear-gradient(45deg, rgba(236, 72, 153, 0.1), rgba(147, 51, 234, 0.1));
+            border: 1px solid rgba(236, 72, 153, 0.3);
+            border-radius: 20px;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .rotating {
+            animation: rotate 20s linear infinite;
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-black/20 backdrop-blur-md border-b border-pink-500/30">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold text-gradient">🔮 Таро Лина</div>
+                <div class="flex items-center space-x-4">
+                    <a href="https://www.instagram.com/stories/highlights/18027153980417684/" target="_blank" class="btn-primary px-4 py-2 rounded-full text-sm font-medium">📸 Insta</a>
+                    <a href="https://wa.me/84565102072" target="_blank" class="btn-primary px-6 py-2 rounded-full text-sm font-medium">Заказать расклад</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 px-6">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-20 left-10 text-6xl floating">🔮</div>
+            <div class="absolute top-40 right-20 text-4xl floating" style="animation-delay: -2s;">✨</div>
+            <div class="absolute bottom-40 left-20 text-5xl floating" style="animation-delay: -4s;">🌟</div>
+            <div class="absolute bottom-20 right-10 text-3xl rotating">🎴</div>
+        </div>
+        
+        <div class="text-center max-w-4xl mx-auto relative z-10">
+            <div class="mystical-border p-12 mb-8">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                    <span class="text-white">Твоя личная таролог,</span><br>
+                    <span class="text-gradient">которая видит твою судьбу 🔮</span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed">
+                    Профессиональный таролог с опытом более 5 лет. Точные расклады, которые меняют жизни. 
+                    Персональный подход к каждому клиенту и гарантия результата ✨
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                    <a href="https://wa.me/84565102072" target="_blank" class="btn-primary px-8 py-4 rounded-full text-lg font-semibold">
+                        💬 Заказать расклад
+                    </a>
+                    <a href="https://t.me/taro_lina_79" target="_blank" class="border-2 border-pink-500 px-8 py-4 rounded-full text-lg font-semibold hover:bg-pink-500/10 transition-all">
+                        📱 Написать мне
+                    </a>
+                </div>
+                
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-gradient mb-2">2000+</div>
+                    <div class="text-gray-300">Довольных клиентов</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    <span class="text-white">Профессиональные таро-консультации</span><br>
+                    <span class="text-gradient">со скидкой 75% 🔥</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Выбери свой расклад и получи точные ответы на все вопросы. Работаю только по предоплате - рубли и криптовалюта.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="mystical-border p-6 card-hover">
+                    <div class="text-center mb-4">
+                        <div class="text-4xl mb-2">💕</div>
+                        <h3 class="text-xl font-bold text-white mb-2">Любовный расклад</h3>
+                        <div class="flex items-center justify-center space-x-2 mb-4">
+                            <span class="text-2xl font-bold text-gradient">1200 ₽</span>
+                            <span class="text-lg text-gray-400 line-through">4800 ₽</span>
+                        </div>
+                    </div>
+                    <ul class="text-gray-300 space-y-2 mb-6 flex-grow">
+                        <li>✨ Отношения и совместимость</li>
+                        <li>💖 Чувства партнера к вам</li>
+                        <li>🔮 Прогноз развития отношений</li>
+                        <li>📝 ~1800 символов ответа</li>
+                    </ul>
+                    <a href="https://wa.me/84565102072" target="_blank" class="btn-primary w-full py-3 rounded-full text-center font-semibold block">
+                        Заказать расклад
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="mystical-border p-6 card-hover">
+                    <div class="text-center mb-4">
+                        <div class="text-4xl mb-2">💰</div>
+                        <h3 class="text-xl font-bold text-white mb-2">Денежный расклад</h3>
+                        <div class="flex items-center justify-center space-x-2 mb-4">
+                            <span class="text-2xl font-bold text-gradient">1500 ₽</span>
+                            <span class="text-lg text-gray-400 line-through">6000 ₽</span>
+                        </div>
+                    </div>
+                    <ul class="text-gray-300 space-y-2 mb-6 flex-grow">
+                        <li>💎 Финансовые возможности</li>
+                        <li>📈 Источники дохода</li>
+                        <li>🎯 Инвестиции и риски</li>
+                        <li>📝 ~2250 символов ответа</li>
+                    </ul>
+                    <a href="https://wa.me/84565102072" target="_blank" class="btn-primary w-full py-3 rounded-full text-center font-semibold block">
+                        Заказать расклад
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="mystical-border p-6 card-hover">
+                    <div class="text-center mb-4">
+                        <div class="text-4xl mb-2">🎯</div>
+                        <h3 class="text-xl font-bold text-white mb-2">Персональный расклад</h3>
+                        <div class="flex items-center justify-center space-x-2 mb-4">
+                            <span class="text-2xl font-bold text-gradient">1800 ₽</span>
+                            <span class="text-lg text-gray-400 line-through">7200 ₽</span>
+                        </div>
+                    </div>
+                    <ul class="text-gray-300 space-y-2 mb-6 flex-grow">
+                        <li>🔮 Индивидуальный подход</li>
+                        <li>✨ Ответы на любые вопросы</li>
+                        <li>🎭 Глубокий анализ ситуации</li>
+                        <li>📝 ~2700 символов ответа</li>
+                    </ul>
+                    <a href="https://wa.me/84565102072" target="_blank" class="btn-primary w-full py-3 rounded-full text-center font-semibold block">
+                        Заказать расклад
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Testimonials -->
+    <section class="py-20 px-6 bg-black/20">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    <span class="text-white">Живые эмоции</span><br>
+                    <span class="text-gradient">моих клиентов 🎬</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Настоящие истории людей, которые доверились картам и изменили свою жизнь! Смотри видео отзывы в моем Insta ✨
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <a href="https://www.instagram.com/stories/highlights/18027153980417684/" target="_blank" class="mystical-border p-6 card-hover block">
+                    <div class="text-center mb-4">
+                        <div class="text-4xl mb-2">🎬</div>
+                        <h3 class="text-lg font-bold text-white mb-2">Анна о любовном раскладе</h3>
+                        <p class="text-gray-300 text-sm">После расклада нашла свою половинку! 💕</p>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/stories/highlights/18027153980417684/" target="_blank" class="mystical-border p-6 card-hover block">
+                    <div class="text-center mb-4">
+                        <div class="text-4xl mb-2">📱</div>
+                        <h3 class="text-lg font-bold text-white mb-2">Мария о карьере</h3>
+                        <p class="text-gray-300 text-sm">Поменяла работу по совету и теперь счастлива! ✨</p>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/stories/highlights/18027153980417684/" target="_blank" class="mystical-border p-6 card-hover block">
+                    <div class="text-center mb-4">
+                        <div class="text-4xl mb-2">💫</div>
+                        <h3 class="text-lg font-bold text-white mb-2">Елена о деньгах</h3>
+                        <p class="text-gray-300 text-sm">Доходы выросли в 3 раза! 💰</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="text-center">
+                <a href="https://www.instagram.com/stories/highlights/18027153980417684/" target="_blank" class="btn-primary px-8 py-4 rounded-full text-lg font-semibold inline-flex items-center space-x-2">
+                    <span>📸</span>
+                    <span>Смотреть все отзывы</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 text-gradient">
+                    Частые вопросы 🤔
+                </h2>
+            </div>
+
+            <div class="space-y-6">
+                <div class="mystical-border p-6">
+                    <h3 class="text-xl font-bold text-white mb-3">Как оплачивать?</h3>
+                    <p class="text-gray-300">Принимаю оплату рублями и криптовалютой! Работаю только по предоплате - это гарантия серьезности ваших намерений.</p>
+                </div>
+
+                <div class="mystical-border p-6">
+                    <h3 class="text-xl font-bold text-white mb-3">Можно задавать вопросы после расклада?</h3>
+                    <p class="text-gray-300">Конечно! Общение продолжается до тех пор, пока вы сами не почувствуете, что получили все ответы на свои вопросы.</p>
+                </div>
+
+                <div class="mystical-border p-6">
+                    <h3 class="text-xl font-bold text-white mb-3">Где посмотреть отзывы?</h3>
+                    <p class="text-gray-300">Все отзывы в моих хайлайтс в Instagram и видео-отзывы на сайте. Смотрите реальные истории моих клиентов!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="py-20 px-6 bg-black/20">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-gradient">
+                Связаться со мной 📞
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="mystical-border p-8">
+                    <h3 class="text-2xl font-bold text-white mb-6">Контакты</h3>
+                    <div class="space-y-4 text-lg">
+                        <a href="https://wa.me/84565102072" target="_blank" class="flex items-center justify-center space-x-3 text-green-400 hover:text-green-300 transition-colors">
+                            <span>💬</span>
+                            <span>+84565102072</span>
+                        </a>
+                        <a href="https://t.me/taro_lina_79" target="_blank" class="flex items-center justify-center space-x-3 text-blue-400 hover:text-blue-300 transition-colors">
+                            <span>📱</span>
+                            <span>@taro_lina_79</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mystical-border p-8">
+                    <h3 class="text-2xl font-bold text-white mb-6">Время работы</h3>
+                    <div class="text-lg text-gray-300">
+                        <div class="mb-2">🕰️ Ежедневно</div>
+                        <div>10:00-22:00 МСК</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/84565102072" target="_blank" class="btn-primary px-8 py-4 rounded-full text-lg font-semibold">
+                    💬 Заказать расклад в WhatsApp
+                </a>
+                <a href="https://t.me/taro_lina_79" target="_blank" class="border-2 border-pink-500 px-8 py-4 rounded-full text-lg font-semibold hover:bg-pink-500/10 transition-all">
+                    📱 Написать в Telegram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-pink-500/30">
+        <div class="container mx-auto text-center">
+            <div class="text-2xl font-bold text-gradient mb-4">🔮 Таро Лина</div>
+            <p class="text-gray-400 mb-6">Профессиональный таролог • Точные расклады • Гарантия результата</p>
+            
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="https://wa.me/84565102072" target="_blank" class="text-green-400 hover:text-green-300 transition-colors">💬 WhatsApp</a>
+                <a href="https://t.me/taro_lina_79" target="_blank" class="text-blue-400 hover:text-blue-300 transition-colors">📱 Telegram</a>
+                <a href="https://www.instagram.com/stories/highlights/18027153980417684/" target="_blank" class="text-pink-400 hover:text-pink-300 transition-colors">📸 Instagram</a>
+            </div>
+            
+            <p class="text-gray-500 text-sm">© 2024 Таро Лина. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add loading animation
+        window.addEventListener('load', function() {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease-in-out';
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
