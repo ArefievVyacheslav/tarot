@@ -112,18 +112,18 @@ const VideoTestimonialsSection = () => {
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px] mb-[60px]">
-              {videoTestimonials.map((video, index) => (
-                <motion.a
-                  key={video.id}
-                  href={video.instagramUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  initial={{ opacity: 0, y: 50 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: index * 0.1 }}
-                  whileHover={{ y: -10, scale: 1.02 }}
-                  className="group relative bg-gradient-to-br from-dark-200/60 to-dark-300/60 backdrop-blur-sm border border-pink-500/30 rounded-[25px] p-[20px] cursor-pointer overflow-hidden block"
-                >
+             {videoTestimonials.map((video, index) => (
+               <motion.a
+                 key={video.id}
+                 href={video.instagramUrl}
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 initial={{ opacity: 0, y: 50 }}
+                 whileInView={{ opacity: 1, y: 0 }}
+                 transition={{ duration: 0.6, delay: index * 0.1 }}
+                 whileHover={{ y: -10, scale: 1.02 }}
+                 className="group relative bg-gradient-to-br from-dark-200/60 to-dark-300/60 backdrop-blur-sm border border-pink-500/30 rounded-[25px] p-[20px] cursor-pointer overflow-hidden block"
+               >
                 <div className="relative">
                   <div className="aspect-[4/3] bg-gradient-to-br from-pink-500/20 to-purple-600/20 rounded-[15px] flex items-center justify-center mb-[15px] relative overflow-hidden">
                     <motion.div
@@ -173,11 +173,11 @@ const VideoTestimonialsSection = () => {
                       </div>
                     </div>
 
-                      <div className="flex items-center space-x-[5px] text-[12px] text-pink-400">
-                        <Instagram className="w-[14px] h-[14px]" />
-                        <span>Смотреть</span>
-                        <ExternalLink className="w-[12px] h-[12px]" />
-                      </div>
+                     <div className="flex items-center space-x-[5px] text-[12px] text-pink-400">
+                       <Instagram className="w-[14px] h-[14px]" />
+                       <span>Смотреть</span>
+                       <ExternalLink className="w-[12px] h-[12px]" />
+                     </div>
                   </div>
                 </div>
 
@@ -193,9 +193,9 @@ const VideoTestimonialsSection = () => {
                     delay: index * 0.3,
                   }}
                 />
-                </motion.a>
-              ))}
-            </div>
+               </motion.a>
+             ))}
+           </div>
 
           <motion.div
             initial={{ opacity: 0, y: 50 }}
